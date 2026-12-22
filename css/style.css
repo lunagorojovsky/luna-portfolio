@@ -377,6 +377,6 @@ body {
   }
 
    /* 22. Recortes */
-  .proyecto:nth-child(22) { left: 70% !important; top: 1950x !important; 
+  .proyecto:nth-child(22) { left: 70% !important; top: 1900x !important; 
                           transform: scale(0.80) !important;
   }
