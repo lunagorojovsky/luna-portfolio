@@ -265,7 +265,7 @@ body {
   width: 115vw;
   min-width: 115vw;
   max-width: none;
-  min-height: 1900px;
+  min-height: 2100px;
   padding-left: 0;
   padding-right: 0;
   overflow: visible;
@@ -372,11 +372,11 @@ body {
   }
 
    /* 21. Olivia Wald S8 */
-  .proyecto:nth-child(21) { left: -2% !important; top: 1790px !important; 
-                          transform: scale(0.60) !important;
+  .proyecto:nth-child(21) { left: -2% !important; top: 1860px !important; 
+                          transform: scale(0.80) !important;
   }
 
    /* 22. Recortes */
-  .proyecto:nth-child(22) { left: 50% !important; top: 1780px !important; 
-                          transform: scale(0.95) !important;
+  .proyecto:nth-child(22) { left: 50% !important; top: 1880px !important; 
+                          transform: scale(0.80) !important;
   }
