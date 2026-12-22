@@ -370,3 +370,13 @@ body {
   .proyecto:nth-child(20) { left: 61% !important; top: 1720px !important; 
                           transform: scale(0.70) !important;
   }
+
+   /* 21. Olivia Wald S8 */
+  .proyecto:nth-child(20) { left: -2% !important; top: 1790px !important; 
+                          transform: scale(0.60) !important;
+  }
+
+   /* 22. Recortes */
+  .proyecto:nth-child(20) { left: 50% !important; top: 1780px !important; 
+                          transform: scale(0.95) !important;
+  }
