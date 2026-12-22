@@ -265,7 +265,7 @@ body {
   width: 115vw;
   min-width: 115vw;
   max-width: none;
-  min-height: 1950px;
+  min-height: 2100px;
   padding-left: 0;
   padding-right: 0;
   overflow: visible;
@@ -377,6 +377,6 @@ body {
   }
 
    /* 22. Recortes */
-  .proyecto:nth-child(22) { left: 70% !important; top: 2010px !important; 
+  .proyecto:nth-child(22) { left: 70% !important; top: 1950x !important; 
                           transform: scale(0.80) !important;
   }
